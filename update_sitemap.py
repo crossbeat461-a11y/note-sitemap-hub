@@ -13,9 +13,9 @@ from zoneinfo import ZoneInfo
 
 CREATOR = "ktech_dev"
 TZ = ZoneInfo("Asia/Tokyo")
-UA = "K-Tech-Studio-NoteIndex/1.0 (+https://k-tech-lab.vercel.app/)"
+UA = "K-Tech Lab-NoteIndex/1.0 (+https://k-techlab.com/)"
 NOTE_HOME = f"https://note.com/{CREATOR}"
-HOMEPAGE = "https://k-tech-lab.vercel.app/"
+HOMEPAGE = "https://k-techlab.com/"
 PAGE_URL = "https://crossbeat461-a11y.github.io/note-sitemap-hub/"
 OG_IMAGE = f"{PAGE_URL}ogp.jpg"
 SITEMAP_FILE = Path("sitemap.xml")
@@ -102,22 +102,22 @@ def write_index(rows: list[dict], generated: str) -> None:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>K-Tech Studio — note 全記事一覧</title>
+  <title>K-Tech Lab — note 全記事一覧</title>
   <meta name="description" content="note @ktech_dev の公開記事一覧。毎日自動更新。">
-  <meta property="og:title" content="K-Tech Studio — note 全記事一覧">
+  <meta property="og:title" content="K-Tech Lab — note 全記事一覧">
   <meta property="og:description" content="note @ktech_dev の公開記事一覧。毎日自動更新。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{PAGE_URL}">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:site_name" content="K-Tech Studio">
+  <meta property="og:site_name" content="K-Tech Lab">
   <meta property="og:image" content="{OG_IMAGE}">
   <meta property="og:image:secure_url" content="{OG_IMAGE}">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="K-Tech Studio">
+  <meta property="og:image:alt" content="K-Tech Lab">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="K-Tech Studio — note 全記事一覧">
+  <meta name="twitter:title" content="K-Tech Lab — note 全記事一覧">
   <meta name="twitter:description" content="note @ktech_dev の公開記事一覧。毎日自動更新。">
   <meta name="twitter:image" content="{OG_IMAGE}">
   <meta name="note:card" content="summary_large_image">
@@ -142,7 +142,7 @@ def write_index(rows: list[dict], generated: str) -> None:
 </head>
 <body>
   <h1>note 全記事一覧</h1>
-  <p class="meta">K-Tech Studio / 開発担当　{len(rows)}件　最終更新 {html.escape(generated)}</p>
+  <p class="meta">K-Tech Lab / 開発担当　{len(rows)}件　最終更新 {html.escape(generated)}</p>
   <p>このページは毎日自動で更新されます。note の目録記事から開いてください。</p>
   <ol>
 {body}
