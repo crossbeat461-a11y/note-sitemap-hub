@@ -1,7 +1,12 @@
 {
-  "generated": "2026-12-06 08:52 JST",
-  "count": 92,
+  "generated": "2026-12-07 08:58 JST",
+  "count": 93,
   "notes": [
+    {
+      "title": "K-Tech LabのHPを、ターミナルっぽく遊べるようにした話",
+      "url": "https://note.com/ktech_dev/n/n1099ad565df4",
+      "date": "2026-12-06"
+    },
     {
       "title": "【Mac版】Excelバーコード一括作成ツール Pro版（JAN13/JAN8対応・検算機能付）",
       "url": "https://note.com/ktech_dev/n/n2de43b9c2950",
@@ -228,17 +233,17 @@
       "date": "2026-04-29"
     },
     {
-      "title": "K-Tech Studio / Repositories #004：DBレスの心臓：news.txt に「命」を吹き込むパース・ロジック。",
+      "title": "K-Tech Lab / Repositories #004：DBレスの心臓：news.txt に「命」を吹き込むパース・ロジック。",
       "url": "https://note.com/ktech_dev/n/na36208920ab6",
       "date": "2026-04-28"
     },
     {
-      "title": "サイトマップ（目録）：K-Tech Studio の思考プロトコル",
+      "title": "サイトマップ（目録）：K-Tech Lab の思考プロトコル",
       "url": "https://note.com/ktech_dev/n/n4eb9d70dc172",
       "date": "2026-04-28"
     },
     {
-      "title": "K-Tech Studio:全記事一覧 - List of All Articles -",
+      "title": "K-Tech Lab:全記事一覧 - List of All Articles -",
       "url": "https://note.com/ktech_dev/n/na4740e5e88a3",
       "date": "2026-04-28"
     },
@@ -288,12 +293,12 @@
       "date": "2026-04-15"
     },
     {
-      "title": "K-Tech Studio / Repositories #003：DOMの深淵　<div>の城を捨て、論理の石を積む。",
+      "title": "K-Tech Lab / Repositories #003：DOMの深淵　<div>の城を捨て、論理の石を積む。",
       "url": "https://note.com/ktech_dev/n/n110b2abccf43",
       "date": "2026-04-13"
     },
     {
-      "title": "K-Tech Studio / Repositories #002：理想を捨てて、あえて「DBレスPHP」を選んだ理由。",
+      "title": "K-Tech Lab / Repositories #002：理想を捨てて、あえて「DBレスPHP」を選んだ理由。",
       "url": "https://note.com/ktech_dev/n/nac0e2d9503cb",
       "date": "2026-04-12"
     },
@@ -323,7 +328,7 @@
       "date": "2026-04-08"
     },
     {
-      "title": "K-Tech Studio / Repositories #001：「会社を表現する」という重圧。ポートレートサイト構築における技術選定のブリッジ",
+      "title": "K-Tech Lab / Repositories #001：「会社を表現する」という重圧。ポートレートサイト構築における技術選定のブリッジ",
       "url": "https://note.com/ktech_dev/n/nbc41b0a30eae",
       "date": "2026-04-07"
     },
