@@ -1,6 +1,6 @@
 # note-sitemap-hub
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_studio)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_lab)
 
 [note @ktech_dev](https://note.com/ktech_dev) の公開記事一覧を、毎日自動で更新する。
 
@@ -25,4 +25,4 @@ https://note.com/ktech_dev · https://x.com/K_Tech_Dev
 
 ## 支援
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
